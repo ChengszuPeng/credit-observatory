@@ -1,13 +1,14 @@
 <!doctype html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Credit Observatory</title>
-<link rel="stylesheet" href="dashboard.css">
-<script defer src="vendor/plotly.min.js"></script><script defer src="dashboard.js"></script>
-</head>
-<body>
-<aside><div class="brand"><span>◈</span> Credit Observatory</div><nav></nav>
-<footer>US MARKETS &nbsp; / &nbsp; SNAPSHOT<br><time></time><br><a href="https://github.com/ChengszuPeng/credit-observatory#readme" target="_blank" rel="noopener">Methodology ↗</a></footer></aside>
-<main><header><span>CREDIT OBSERVATORY &nbsp; / &nbsp; RESEARCH DESK</span><span id="asof"></span></header>
-<div id="view">Loading markets…</div></main></body></html>
+<link rel="preload" href="vendor/SourceSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="dashboard.css?v=streamlit1">
+<script defer src="vendor/plotly.min.js"></script><script defer src="dashboard.js?v=streamlit1"></script>
+</head><body>
+<button id="expand" aria-label="Expand sidebar">»</button><div id="backdrop"></div>
+<aside><button id="collapse" aria-label="Collapse sidebar">«</button><nav></nav>
+<footer><h3>◈ Credit Observatory</h3><small>US MARKETS / SNAPSHOT</small><p>Nasdaq through <time></time></p><small>Research only • Scores are relative indicators, not probabilities.</small></footer></aside>
+<div class="toolbar"><a href="https://github.com/ChengszuPeng/credit-observatory" target="_blank" rel="noopener">GitHub</a><details><summary aria-label="Main menu">⋮</summary><div><a href="https://github.com/ChengszuPeng/credit-observatory#readme" target="_blank" rel="noopener">Methodology ↗</a><button id="full">Fullscreen</button></div></details></div>
+<main><header>CREDIT OBSERVATORY / RESEARCH DESK • US</header><div id="view">Loading markets…</div></main>
+</body></html>

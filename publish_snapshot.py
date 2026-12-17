@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 import pandas as pd
+import plotly.io as pio
 
 from src.analytics.risk import (
     CFG,
@@ -31,10 +32,10 @@ def table(frame, name):
     return rows(frame.rename_axis(name).reset_index())
 
 
-def weekly(d):
+def daily(d):
     b = d.dropna(how="all").copy()
     b["Date"] = b.index.strftime("%Y-%m-%d")
-    return rows(b.groupby(b.index.to_period("W")).last().reset_index(drop=True))
+    return rows(b.reset_index(drop=True))
 
 
 def main():
@@ -69,6 +70,7 @@ def main():
     q["first"] = q["first"].dt.strftime("%Y-%m-%d")
     q["last"] = q["last"].dt.strftime("%Y-%m-%d")
     data = {
+        "template": pio.templates["plotly_dark"].to_plotly_json(),
         "date": str(f.index[-1].date()),
         "regime": str(last.Regime),
         "metrics": [
@@ -76,7 +78,7 @@ def main():
         ],
         "tape": table(tape, "Series"),
         "components": table(parts, "Factor"),
-        "history": weekly(
+        "history": daily(
             f[["Monitor", "Core", "Correlation"]]
             .join(a[["Baa-Aaa", "Baa-10Y", "Curve"]])
             .loc["1990":]
@@ -131,7 +133,7 @@ def main():
             d = v.loc[lo:hi, ["Spread", "Z252", "Percentile"]].copy()
             d["Indexed"] = 100 * d.Spread / d.Spread.iloc[0]
             d["Date"] = d.index.strftime("%Y-%m-%d")
-            data["cycles"][k][name] = rows(d if k == "EBP" else d.iloc[::5])
+            data["cycles"][k][name] = rows(d)
     for k in ["Baa-Aaa", "Baa-10Y", "Curve"]:
         data["momentum"][k] = table(indicators(a[k].reindex(f.index)).tail(252), "Date")
     for name, t in [*e.Anchor.items(), ("Current", data["date"])]:

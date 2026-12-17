@@ -2,7 +2,7 @@
 
 **[Open the seven-page dashboard](https://chengszupeng.github.io/credit-observatory/)** · [Historical comparison](https://chengszupeng.github.io/credit-observatory/#history) · [CDS monitor](https://chengszupeng.github.io/credit-observatory/#cds)
 
-GitHub Pages serves a dated browser snapshot. Plotly charts use weekly overview observations and sampled cycle curves. The local app includes the full daily tape and ICE histories. The public CDS panel shows [December 15, 2026 trade medians](https://www.thecapex.report/credit), including converted spreads. CSV imports stay in browser memory until reset or reload.
+GitHub Pages serves a dated browser snapshot. Plotly charts use daily observations and monthly EBP. Load a local Streamlit market.csv export under Market tape to display licensed HY and IG series in the browser without uploading them to GitHub. The local app includes the full daily tape and ICE histories. The public CDS panel shows [December 15, 2026 trade medians](https://www.thecapex.report/credit), including converted spreads. CSV imports stay in browser memory until reset or reload.
 
 To refresh the public analytics after a local update, run `python publish_snapshot.py`, review the generated `docs/snapshot.json` and publish the docs folder. The sourced CDS snapshot is maintained separately in `docs/dashboard.js`. No private CDS series or raw market files are included.
 
