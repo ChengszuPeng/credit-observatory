@@ -1,0 +1,7 @@
+issuer,year,LT debt incl current,Operating income,Interest,CFO,Capex,source
+MSFT,2024,44937,109433,2935,118548,44477,https://www.microsoft.com/investor/reports/ar25/index.html
+MSFT,2025,43151,128528,2385,136162,64551,https://www.microsoft.com/investor/reports/ar26/index.html
+MSFT,2026,40294,155237,3051,182935,115948,https://www.microsoft.com/investor/reports/ar26/index.html
+META,2024,28826,69380,715,91328,37256,https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm
+META,2025,58744,83276,1165,115800,69691,https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm
+MSFT,2000,,,,13961,879,https://www.microsoft.com/investor/reports/ar00/cash.htm

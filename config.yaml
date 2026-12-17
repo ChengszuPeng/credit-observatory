@@ -1,0 +1,22 @@
+weights:
+  Baa-Aaa: 22
+  HY: 12
+  IG: 10
+  CDS: 8
+  Momentum: 14
+  EBP: 8
+  Inversion: 7
+  VIX: 9
+  Divergence: 5
+  NFCI: 5
+thresholds: [25, 50, 75]
+events:
+  Asia: '1997-10-07'
+  LTCM: '1998-07-17'
+  Dot-com: '2000-03-10'
+  GFC: '2007-10-09'
+  Euro crisis: '2011-04-29'
+  Q4 selloff: '2018-09-20'
+  Pandemic: '2020-02-19'
+  Tightening: '2022-01-03'
+  Tariffs: '2025-02-19'

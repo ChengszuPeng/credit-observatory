@@ -1,0 +1,10 @@
+.venv/
+.env
+data/raw/*
+data/processed/*
+!**/.gitkeep
+*.log
+__pycache__/
+.*_cache/
+.DS_Store
+reports/*.html
