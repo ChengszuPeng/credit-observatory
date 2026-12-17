@@ -1,12 +1,10 @@
 # Credit Observatory
 
-**[Open the browser research brief](https://chengszupeng.github.io/credit-observatory/)** · 16 December 2026 snapshot · No installation or login required.
+**[Open the seven-page dashboard](https://chengszupeng.github.io/credit-observatory/)** · [Historical comparison](https://chengszupeng.github.io/credit-observatory/#history) · [CDS monitor](https://chengszupeng.github.io/credit-observatory/#cds)
 
-The Moody’s Baa–Aaa gap rose 1 bp over the final 60 joint observations before the March 2000 Nasdaq peak and fell 9 bp before the October 2007 S&P 500 peak. It rose 7 bp in the equivalent window ending December 16, 2026. The brief also compares five technology issuers’ [reported CDS trades](https://www.thecapex.report/credit) for December 15, including some converted spreads. There is no continuous CDS history or verified current CDX IG/HY feed here.
+GitHub Pages serves a dated browser snapshot. Plotly charts use weekly overview observations and sampled cycle curves. The local app includes the full daily tape and ICE histories. The public CDS panel shows [December 15, 2026 trade medians](https://www.thecapex.report/credit), including converted spreads. CSV imports stay in browser memory until reset or reload.
 
-The public brief is a fixed snapshot. The seven-page Streamlit dashboard runs locally and supports licensed CSV imports. Restricted datasets, credentials and generated local reports are excluded from Git.
-
-A local US corporate credit research terminal. Start with **Market Overview**, check **Data Quality and Sources**, then open **Quantitative Research** to audit the evidence. The standalone report is generated at `reports/credit-review.html`. It contains a dated snapshot, a historical exhibit, source links, performance diagnostics and issuer case studies.
+To refresh the public analytics after a local update, run `python publish_snapshot.py`, review the generated `docs/snapshot.json` and publish the docs folder. The sourced CDS snapshot is maintained separately in `docs/dashboard.js`. No private CDS series or raw market files are included.
 
 ## Run locally
 
